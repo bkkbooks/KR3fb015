@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb015/tls/v1/juan/2
+seq: 2
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 楊子雲曰通天地人曰儒後之儒者懲玩物喪志之害於是孤守此心一切開物成務之學而牆不理此吾夫子所謂小人儒也上天下地往古來今何莫非此心之所變現吾身在此心中無有窮盡彼小人儒者以為心在身中所認者血肉耳豈心之量哉即如律曆一家三代以來儒者鮮有不通其說至宋而失其傳翁季所講未嘗不探賾索隱肰言理而不知數終無益也康節尤為獨貚而皇極一書止為死數不能合天其間稍有究心於其學者又往往私為獨得名之絶學近代荆川能窺郭守敬之祕
+  hash: sha256:faf50632861a532c2b0cbd9aafccb2487387f7c21940f9c991cc517876a7f890
+metadata:
+  title: 曆學假如
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb015.xml
+hash: sha256:6cbcca3429bf536731e584593c4b27b933580236550267ae69c42f43094b59d2

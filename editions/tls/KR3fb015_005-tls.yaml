@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb015/tls/v1/juan/5
+seq: 5
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 曆學假如
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb015.xml
+hash: sha256:5281c7346e673a7fdc4e213b10a0d3a9876c5af8585fec253ada58c0a2cb0c28
