@@ -70,7 +70,6 @@ markers:
   - {type: punctuation, offset: 314, content: ○, id: KR3fb015_tls_108-bkkpn15}
   - {type: punctuation, offset: 316, content: ○, id: KR3fb015_tls_108-bkkpn16}
   - {type: punctuation, offset: 317, content: ○, id: KR3fb015_tls_108-bkkpn17}
-  - {type: substitution, offset: 317, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3592}}
   - {type: 'tls:seg', offset: 318, content: '', id: KR3fb015_tls_001-p54.s25}
   - {type: line-break, offset: 318, content: '', id: KX_25_dup44, _xml_error: duplicate-id, _xml_original_id: KX_25}
   - {type: 'tls:seg', offset: 321, content: '', id: KR3fb015_tls_001-p54.s26}
@@ -82,7 +81,6 @@ markers:
   - {type: 'tls:seg', offset: 348, content: '', id: KR3fb015_tls_001-p54.s28.1}
   - {type: line-break, offset: 348, content: '', id: KX_28_dup45, _xml_error: duplicate-id, _xml_original_id: KX_28}
   - {type: punctuation, offset: 361, content: ○, id: KR3fb015_tls_108-bkkpn20}
-  - {type: substitution, offset: 363, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3592}}
   - {type: 'tls:seg-start', offset: 367, content: '', id: KR3fb015_tls_001-p54.s28.2, seg_type: comm, member_ids: [KR3fb015_tls_001-p54.s28.2]}
   - {type: 'tls:seg', offset: 367, content: '', id: KR3fb015_tls_001-p54.s28.2}
   - {type: line-break, offset: 369, content: '', id: KR3fb015_tls_108-bkklb2}
@@ -95,4 +93,4 @@ markers:
   - {type: 'tls:seg', offset: 418, content: '', id: KR3fb015_tls_001-p54.s31}
   - {type: line-break, offset: 418, content: '', id: KX_31_dup42, _xml_error: duplicate-id, _xml_original_id: KX_31}
   back: []
-hash: sha256:cadb4fd0775aab043da92e3d65530638ae685efccb42ddf9c7b36f45302fbb73
+hash: sha256:1f9879a2c6589a1a6ab4570c987e34b2239bf7fc385a5303cb35f4c79423757e
