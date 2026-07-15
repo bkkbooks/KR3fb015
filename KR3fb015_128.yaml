@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 七十九秒九六六卽食甚宿次
-  hash: sha256:5fa70f7396bc208240ab1bdd5c309d467b2f670d6ecbecb0ca66610f299caf74
+  text: 七十九秒九六六即食甚宿次
+  hash: sha256:bea8909a210ba4ac3a7f7ee8a3aa0838f7a3183c2454d63daf634f12748c968f
 metadata:
   title: 曆學假如
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fb015.xml
-hash: sha256:eae77a43c3447b8dd3cdb2d8947ce15540fa5391dacd74c533a73147ccd24381
+hash: sha256:b218a98204a17cf39b7ab2290460a624d0abe5918e532f64af7d5c9f5f641e71

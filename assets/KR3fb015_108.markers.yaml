@@ -70,6 +70,7 @@ markers:
   - {type: punctuation, offset: 314, content: ○, id: KR3fb015_tls_108-bkkpn15}
   - {type: punctuation, offset: 316, content: ○, id: KR3fb015_tls_108-bkkpn16}
   - {type: punctuation, offset: 317, content: ○, id: KR3fb015_tls_108-bkkpn17}
+  - {type: substitution, offset: 317, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: 'tls:seg', offset: 318, content: '', id: KR3fb015_tls_001-p54.s25}
   - {type: line-break, offset: 318, content: '', id: KX_25_dup44, _xml_error: duplicate-id, _xml_original_id: KX_25}
   - {type: 'tls:seg', offset: 321, content: '', id: KR3fb015_tls_001-p54.s26}
@@ -81,6 +82,7 @@ markers:
   - {type: 'tls:seg', offset: 348, content: '', id: KR3fb015_tls_001-p54.s28.1}
   - {type: line-break, offset: 348, content: '', id: KX_28_dup45, _xml_error: duplicate-id, _xml_original_id: KX_28}
   - {type: punctuation, offset: 361, content: ○, id: KR3fb015_tls_108-bkkpn20}
+  - {type: substitution, offset: 363, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: 'tls:seg-start', offset: 367, content: '', id: KR3fb015_tls_001-p54.s28.2, seg_type: comm, member_ids: [KR3fb015_tls_001-p54.s28.2]}
   - {type: 'tls:seg', offset: 367, content: '', id: KR3fb015_tls_001-p54.s28.2}
   - {type: line-break, offset: 369, content: '', id: KR3fb015_tls_108-bkklb2}
@@ -93,4 +95,4 @@ markers:
   - {type: 'tls:seg', offset: 418, content: '', id: KR3fb015_tls_001-p54.s31}
   - {type: line-break, offset: 418, content: '', id: KX_31_dup42, _xml_error: duplicate-id, _xml_original_id: KX_31}
   back: []
-hash: sha256:1f9879a2c6589a1a6ab4570c987e34b2239bf7fc385a5303cb35f4c79423757e
+hash: sha256:961e287b7dc9aa221cc85aeb0d319a4da658bd2e8e5429c0b7137d8e92c92c31
